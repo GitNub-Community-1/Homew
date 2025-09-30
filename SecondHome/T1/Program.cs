@@ -1,0 +1,14 @@
+﻿var categoryRepo = new CategoryRepository();
+var postRepo = new PostRepository();
+categoryRepo.CreateCategory("Tech");
+categoryRepo.CreateCategory("News");
+postRepo.CreatePost("Softclub News", "New course launched", 1);
+postRepo.CreatePost("Tech Update", "New framework released", 1);
+var allPosts = postRepo.GetPosts();
+Console.WriteLine("All Posts: " + allPosts.Count);
+var postByName = postRepo.GetPostByName("Softclub News");
+Console.WriteLine("Post by Name: " + postByName?.Title);
+var techPosts = postRepo.GetPostsByCategoryId(1);
+Console.WriteLine("Tech Posts: " + techPosts.Count);
+postRepo.DeletePost(1);
+Console.WriteLine("After deletion: " + postRepo.GetPosts().Count);

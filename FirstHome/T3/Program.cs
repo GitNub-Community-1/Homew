@@ -1,0 +1,11 @@
+﻿using T3;
+decimal usd = 100;
+Console.WriteLine("USD to EUR: " + CurrencyConverter.ConvertUsdToEur(usd));
+Console.WriteLine("USD to UZS: " + CurrencyConverter.ConvertUsdToUzs(usd));
+decimal eur = 100;
+Console.WriteLine("EUR to USD: " + CurrencyConverter.ConvertEurToUsd(eur));
+Console.WriteLine("EUR to UZS: " + CurrencyConverter.ConvertEurToUzs(eur));
+decimal uzs = 500000;
+Console.WriteLine("UZS to USD: " + CurrencyConverter.ConvertUzsToUsd(uzs));
+Console.WriteLine("UZS to EUR: " + CurrencyConverter.ConvertUzsToEur(uzs));
+Console.WriteLine("Custom conversion: " + CurrencyConverter.ConvertCustom(100, 1.5m));
